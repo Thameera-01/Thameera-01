@@ -4,7 +4,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Information+Systems+Undergraduate+%40+SUSL;Full-Stack+Developer+%7C+AI%2FML+%26+Cloud+Builder;AWS+Certified+AI+Practitioner+(SimuLearn);Building+Scalable+Web+%26+Distributed+Systems" alt="Typing SVG" />
   </p>    
   <p>                                                                          
-    <a href="https://www.linkedin.com/in/thameera-thathsara" target="_blank">             
+    <a href="https://www.linkedin.com/in/thameera-thathsara" target="_blank">              
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://medium.com/@thameerathathsara" target="_blank">
